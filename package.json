@@ -1,0 +1,19 @@
+{
+  "name": "earnings-sentiment-tracker",
+  "version": "1.0.0",
+  "description": "MCP server + live dashboard for earnings news sentiment analysis",
+  "type": "module",
+  "scripts": {
+    "start:mcp": "node mcp-server.mjs",
+    "start:dashboard": "node dashboard-server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "zod": "^3.22.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
