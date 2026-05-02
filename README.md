@@ -6,6 +6,9 @@ A production-ready **MCP server + live dashboard** for real-time earnings news s
 
 ---
 
+### Demo 
+https://www.youtube.com/watch?v=2BjwPEDuUcw
+
 ## How it works
 
 ```
